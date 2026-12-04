@@ -1,5 +1,6 @@
 # SonarQube
-
+### Helm chart : 2026.6.1000, Chart appVersion (metadata)	2026.5.0
+### image : sonarqube:26.12.0.136340-community
 Code better in more than 30 languages. Improve Code Quality and Code Security throughout your workflow. [SonarQube Server](https://www.sonarsource.com/products/sonarqube/) can detect Bugs, Vulnerabilities, Security Hotspots and Code Smells and give you the guidance to fix them.
 
 ## Introduction
